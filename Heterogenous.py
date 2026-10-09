@@ -11,5 +11,3 @@ list1 = my_list[index]
 list2 = my_list[index]
 print("First list", list1)
 print("Highest no list:", list2)
-
-#add two no at third position on the list
